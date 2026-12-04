@@ -1,0 +1,13 @@
+# Built by build.ps1 or GitHub Actions; published in Releases, not in the repo.
+*.exe
+*.pdb
+
+# Machine-specific HidHide undo list and diagnostics.
+hidhide-undo.txt
+dump.txt
+
+# Original screenshots show account details; the cleaned copies are in screenshots/.
+proof/
+
+# Local drafts.
+reddit-post.md

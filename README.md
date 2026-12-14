@@ -5,6 +5,10 @@
 > 🎮 **Made for Brawlhalla.** Pads8 is built and tested only for **Brawlhalla's 8-player local
 > Couch Party** on PC (Steam). Other games aren't supported.
 
+> 💡 **Want one app for all your games?** Download **[PadSwitch](https://github.com/blbl25522-design/PadSwitch/releases/latest)**.
+> It fixes XInput limits in any game and has a **ready-made Brawlhalla profile** that does exactly
+> what Pads8 does, so you don't need this tool. Pads8 is for Brawlhalla only; PadSwitch works with every game.
+
 Brawlhalla's Couch Party supports 8 players, but on PC the 5th controller usually doesn't work.
 Pads8 lets **8 real controllers** play local matches. It doesn't use keyboard emulation and it
 doesn't touch the game.
@@ -122,6 +126,10 @@ GitHub Actions builds every release from this source.
 
 > 🎮 **أداة خاصة بلعبة Brawlhalla.** صُممت Pads8 وجُرّبت فقط للعب **8 لاعبين محليًا في وضع Couch Party**
 > في Brawlhalla على PC (Steam). الألعاب الأخرى غير مدعومة.
+
+> 💡 **تريد تطبيقًا لكل ألعابك؟** حمّل **[PadSwitch](https://github.com/blbl25522-design/PadSwitch/releases/latest)**.
+> يحل مشاكل XInput في كل الألعاب، وفيه **بروفايل جاهز للعبة Brawlhalla** يغنيك عن هذه الأداة.
+> الوظيفة نفسها، لكن Pads8 خاصة بلعبة Brawlhalla فقط، أما PadSwitch فمخصص لكل الألعاب.
 
 يدعم وضع Couch Party في Brawlhalla حتى 8 لاعبين، لكن اليد الخامسة لا تعمل غالبًا على PC.
 تجعل Pads8 **8 أيدٍ حقيقية** تلعب محليًا، بدون محاكاة الكيبورد وبدون تعديل اللعبة.
